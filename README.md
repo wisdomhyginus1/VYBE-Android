@@ -1,2 +1,0 @@
-# VYBE-Android
-Music Player
